@@ -1,0 +1,37 @@
+{
+  "name": "codex-code-mode",
+  "version": "0.2.0",
+  "description": "Local MCP wrapper around TanStack AI Code Mode for arbitrary sandboxed TypeScript execution.",
+  "author": {
+    "name": "Greg",
+    "url": "https://tanstack.com/ai"
+  },
+  "homepage": "https://tanstack.com/blog/tanstack-ai-code-mode",
+  "repository": "https://github.com/TanStack/ai",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "tanstack-ai",
+    "code-mode",
+    "codex"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Codex Code Mode",
+    "shortDescription": "Run arbitrary TypeScript in a local QuickJS sandbox",
+    "longDescription": "Runs a local stdio MCP server that exposes an execute_typescript tool backed by TanStack AI Code Mode's QuickJS isolate. Codex can write TypeScript, execute it, inspect the returned value, and read console output without involving another model.",
+    "developerName": "Greg",
+    "category": "Coding",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://tanstack.com/blog/tanstack-ai-code-mode",
+    "privacyPolicyURL": "https://tanstack.com/privacy-policy",
+    "termsOfServiceURL": "https://tanstack.com/terms-of-service",
+    "defaultPrompt": [
+      "Run a TypeScript snippet in the sandbox",
+      "Execute code and inspect its return value",
+      "Use the sandbox to prototype logic quickly"
+    ],
+    "brandColor": "#1f6feb",
+    "screenshots": []
+  }
+}

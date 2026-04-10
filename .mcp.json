@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "codex-code-mode": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["./dist/index.js"],
+      "cwd": ".",
+      "note": "Local TanStack AI Code Mode wrapper. Build the plugin first with pnpm install && pnpm build. Exposes execute_typescript for sandboxed TypeScript execution. No OpenAI API key is required."
+    }
+  }
+}

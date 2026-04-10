@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.marketplace.seed.json
+.agent-session-marker
